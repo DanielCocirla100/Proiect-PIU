@@ -1,0 +1,5 @@
+dasd, 88/33/33,3
+nurofen, 080626,4
+doxiciclina, 08/09/2028,6
+doxicilina, 08/07-2029,5
+doxi, 09/08/2029,7
